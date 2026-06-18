@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     stages {
-        stage('Build') {
+        stage('Hello') {
             steps {
-                sh 'docker build -t hii .'
+                sh 'echo "Hello Sandhya from Jenkins"'
             }
         }
     }
